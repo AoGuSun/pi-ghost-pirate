@@ -1326,6 +1326,566 @@
           "ms": 140
         }
       ]
+    },
+    {
+      "id": "boo-santa",
+      "kind": "boo",
+      "order": 11,
+      "name": "圣诞小幽灵",
+      "en": "Santa Boo",
+      "desc": "红色圣诞帽，白色绒球向右垂下。",
+      "palette": {
+        "n": "#1F2A44",
+        "y": "#F1BE58",
+        "c": "#D5EEF2",
+        "k": "#14161C",
+        "m": "#6F8F98",
+        "r": "#F09082",
+        "e": "#E05B4C",
+        "w": "#FFFFFF",
+        "s": "#C8D3DC",
+        "g": "#3E8E5A",
+        "t": "#C0392B",
+        "p": "#E8743B",
+        "b": "#5B4B8A",
+        "o": "#F4F1EA",
+        "v": "#D9A441"
+      },
+      "outline": "#6FA3AE",
+      "frames": [
+        {
+          "rows": [
+            "..........ww....",
+            ".........tt.....",
+            "...ttttttttt....",
+            "..tttttttttttt..",
+            ".....cccccc.....",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..cckkcccckkcc..",
+            "..cckkcccckkcc..",
+            "..crcccmmcccrc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cc.cc.cc.cc...",
+            "...c..c..c......",
+            "................"
+          ],
+          "ms": 2600
+        },
+        {
+          "rows": [
+            "..........ww....",
+            ".........tt.....",
+            "...ttttttttt....",
+            "..tttttttttttt..",
+            ".....cccccc.....",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cckkcccckkcc..",
+            "..crcccmmcccrc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cc.cc.cc.cc...",
+            "...c..c..c......",
+            "................"
+          ],
+          "ms": 140
+        }
+      ]
+    },
+    {
+      "id": "boo-party",
+      "kind": "boo",
+      "order": 12,
+      "name": "生日小幽灵",
+      "en": "Birthday Boo",
+      "desc": "彩色锥形生日帽，顶部一颗小绒球。",
+      "palette": {
+        "n": "#1F2A44",
+        "y": "#F1BE58",
+        "c": "#D5EEF2",
+        "k": "#14161C",
+        "m": "#6F8F98",
+        "r": "#F09082",
+        "e": "#E05B4C",
+        "w": "#FFFFFF",
+        "s": "#C8D3DC",
+        "g": "#3E8E5A",
+        "t": "#C0392B",
+        "p": "#E8743B",
+        "b": "#5B4B8A",
+        "o": "#F4F1EA",
+        "v": "#D9A441"
+      },
+      "outline": "#6FA3AE",
+      "frames": [
+        {
+          "rows": [
+            ".......v........",
+            "......rrr.......",
+            ".....vvvvv......",
+            "....rrrrrrr.....",
+            ".....cccccc.....",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..cckkcccckkcc..",
+            "..cckkcccckkcc..",
+            "..crcccmmcccrc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cc.cc.cc.cc...",
+            "...c..c..c......",
+            "................"
+          ],
+          "ms": 2600
+        },
+        {
+          "rows": [
+            ".......v........",
+            "......rrr.......",
+            ".....vvvvv......",
+            "....rrrrrrr.....",
+            ".....cccccc.....",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cckkcccckkcc..",
+            "..crcccmmcccrc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cc.cc.cc.cc...",
+            "...c..c..c......",
+            "................"
+          ],
+          "ms": 140
+        }
+      ]
+    },
+    {
+      "id": "boo-pumpkin",
+      "kind": "boo",
+      "order": 13,
+      "name": "南瓜小幽灵",
+      "en": "Pumpkin Boo",
+      "desc": "万圣节主题，头顶一只橙色小南瓜。",
+      "palette": {
+        "n": "#1F2A44",
+        "y": "#F1BE58",
+        "c": "#D5EEF2",
+        "k": "#14161C",
+        "m": "#6F8F98",
+        "r": "#F09082",
+        "e": "#E05B4C",
+        "w": "#FFFFFF",
+        "s": "#C8D3DC",
+        "g": "#3E8E5A",
+        "t": "#C0392B",
+        "p": "#E8743B",
+        "b": "#5B4B8A",
+        "o": "#F4F1EA",
+        "v": "#D9A441"
+      },
+      "outline": "#6FA3AE",
+      "frames": [
+        {
+          "rows": [
+            "......gg........",
+            "....pppppp......",
+            "..pppppppppp....",
+            "..pppppppppp....",
+            ".....cccccc.....",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..cckkcccckkcc..",
+            "..cckkcccckkcc..",
+            "..crcccmmcccrc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cc.cc.cc.cc...",
+            "...c..c..c......",
+            "................"
+          ],
+          "ms": 2600
+        },
+        {
+          "rows": [
+            "......gg........",
+            "....pppppp......",
+            "..pppppppppp....",
+            "..pppppppppp....",
+            ".....cccccc.....",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cckkcccckkcc..",
+            "..crcccmmcccrc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cc.cc.cc.cc...",
+            "...c..c..c......",
+            "................"
+          ],
+          "ms": 140
+        }
+      ]
+    },
+    {
+      "id": "boo-bunny",
+      "kind": "boo",
+      "order": 14,
+      "name": "兔子小幽灵",
+      "en": "Bunny Boo",
+      "desc": "两只白色长耳朵，内耳是珊瑚色。",
+      "palette": {
+        "n": "#1F2A44",
+        "y": "#F1BE58",
+        "c": "#D5EEF2",
+        "k": "#14161C",
+        "m": "#6F8F98",
+        "r": "#F09082",
+        "e": "#E05B4C",
+        "w": "#FFFFFF",
+        "s": "#C8D3DC",
+        "g": "#3E8E5A",
+        "t": "#C0392B",
+        "p": "#E8743B",
+        "b": "#5B4B8A",
+        "o": "#F4F1EA",
+        "v": "#D9A441"
+      },
+      "outline": "#6FA3AE",
+      "frames": [
+        {
+          "rows": [
+            "..oo........oo..",
+            "..oro......oro..",
+            "..oro......oro..",
+            "..oro......oro..",
+            ".....cccccc.....",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..cckkcccckkcc..",
+            "..cckkcccckkcc..",
+            "..crcccmmcccrc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cc.cc.cc.cc...",
+            "...c..c..c......",
+            "................"
+          ],
+          "ms": 2600
+        },
+        {
+          "rows": [
+            "..oo........oo..",
+            "..oro......oro..",
+            "..oro......oro..",
+            "..oro......oro..",
+            ".....cccccc.....",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cckkcccckkcc..",
+            "..crcccmmcccrc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cc.cc.cc.cc...",
+            "...c..c..c......",
+            "................"
+          ],
+          "ms": 140
+        }
+      ]
+    },
+    {
+      "id": "boo-grad",
+      "kind": "boo",
+      "order": 15,
+      "name": "毕业小幽灵",
+      "en": "Graduate Boo",
+      "desc": "黑色方帽，金色流苏垂在右侧。",
+      "palette": {
+        "n": "#1F2A44",
+        "y": "#F1BE58",
+        "c": "#D5EEF2",
+        "k": "#14161C",
+        "m": "#6F8F98",
+        "r": "#F09082",
+        "e": "#E05B4C",
+        "w": "#FFFFFF",
+        "s": "#C8D3DC",
+        "g": "#3E8E5A",
+        "t": "#C0392B",
+        "p": "#E8743B",
+        "b": "#5B4B8A",
+        "o": "#F4F1EA",
+        "v": "#D9A441"
+      },
+      "outline": "#6FA3AE",
+      "frames": [
+        {
+          "rows": [
+            "..kkkkkkkkkk....",
+            "...kkkkkkkk..v..",
+            "..kkkkkkkkkk.v..",
+            "....kkkkkk...v..",
+            ".....cccccc.....",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..cckkcccckkcc..",
+            "..cckkcccckkcc..",
+            "..crcccmmcccrc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cc.cc.cc.cc...",
+            "...c..c..c......",
+            "................"
+          ],
+          "ms": 2600
+        },
+        {
+          "rows": [
+            "..kkkkkkkkkk....",
+            "...kkkkkkkk..v..",
+            "..kkkkkkkkkk.v..",
+            "....kkkkkk...v..",
+            ".....cccccc.....",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cckkcccckkcc..",
+            "..crcccmmcccrc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cc.cc.cc.cc...",
+            "...c..c..c......",
+            "................"
+          ],
+          "ms": 140
+        }
+      ]
+    },
+    {
+      "id": "boo-beret",
+      "kind": "boo",
+      "order": 16,
+      "name": "贝雷帽小幽灵",
+      "en": "Beret Boo",
+      "desc": "紫色贝雷帽偏向一侧，像一位小画家。",
+      "palette": {
+        "n": "#1F2A44",
+        "y": "#F1BE58",
+        "c": "#D5EEF2",
+        "k": "#14161C",
+        "m": "#6F8F98",
+        "r": "#F09082",
+        "e": "#E05B4C",
+        "w": "#FFFFFF",
+        "s": "#C8D3DC",
+        "g": "#3E8E5A",
+        "t": "#C0392B",
+        "p": "#E8743B",
+        "b": "#5B4B8A",
+        "o": "#F4F1EA",
+        "v": "#D9A441"
+      },
+      "outline": "#6FA3AE",
+      "frames": [
+        {
+          "rows": [
+            ".....bbbb.......",
+            "...bbbbbbbb.....",
+            "..bbbbbbbbbb....",
+            "...bbbbbbbb.....",
+            ".....cccccc.....",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..cckkcccckkcc..",
+            "..cckkcccckkcc..",
+            "..crcccmmcccrc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cc.cc.cc.cc...",
+            "...c..c..c......",
+            "................"
+          ],
+          "ms": 2600
+        },
+        {
+          "rows": [
+            ".....bbbb.......",
+            "...bbbbbbbb.....",
+            "..bbbbbbbbbb....",
+            "...bbbbbbbb.....",
+            ".....cccccc.....",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cckkcccckkcc..",
+            "..crcccmmcccrc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cc.cc.cc.cc...",
+            "...c..c..c......",
+            "................"
+          ],
+          "ms": 140
+        }
+      ]
+    },
+    {
+      "id": "boo-heart",
+      "kind": "boo",
+      "order": 17,
+      "name": "爱心小幽灵",
+      "en": "Heart Boo",
+      "desc": "情人节主题，头顶一颗红心。",
+      "palette": {
+        "n": "#1F2A44",
+        "y": "#F1BE58",
+        "c": "#D5EEF2",
+        "k": "#14161C",
+        "m": "#6F8F98",
+        "r": "#F09082",
+        "e": "#E05B4C",
+        "w": "#FFFFFF",
+        "s": "#C8D3DC",
+        "g": "#3E8E5A",
+        "t": "#C0392B",
+        "p": "#E8743B",
+        "b": "#5B4B8A",
+        "o": "#F4F1EA",
+        "v": "#D9A441"
+      },
+      "outline": "#6FA3AE",
+      "frames": [
+        {
+          "rows": [
+            "...tt....tt.....",
+            "..tttt..tttt....",
+            "..tttttttttt....",
+            "...tttttttt.....",
+            ".....cccccc.....",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..cckkcccckkcc..",
+            "..cckkcccckkcc..",
+            "..crcccmmcccrc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cc.cc.cc.cc...",
+            "...c..c..c......",
+            "................"
+          ],
+          "ms": 2600
+        },
+        {
+          "rows": [
+            "...tt....tt.....",
+            "..tttt..tttt....",
+            "..tttttttttt....",
+            "...tttttttt.....",
+            ".....cccccc.....",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cckkcccckkcc..",
+            "..crcccmmcccrc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cc.cc.cc.cc...",
+            "...c..c..c......",
+            "................"
+          ],
+          "ms": 140
+        }
+      ]
+    },
+    {
+      "id": "boo-flower",
+      "kind": "boo",
+      "order": 18,
+      "name": "花朵小幽灵",
+      "en": "Flower Boo",
+      "desc": "春天主题，头顶一朵小白花。",
+      "palette": {
+        "n": "#1F2A44",
+        "y": "#F1BE58",
+        "c": "#D5EEF2",
+        "k": "#14161C",
+        "m": "#6F8F98",
+        "r": "#F09082",
+        "e": "#E05B4C",
+        "w": "#FFFFFF",
+        "s": "#C8D3DC",
+        "g": "#3E8E5A",
+        "t": "#C0392B",
+        "p": "#E8743B",
+        "b": "#5B4B8A",
+        "o": "#F4F1EA",
+        "v": "#D9A441"
+      },
+      "outline": "#6FA3AE",
+      "frames": [
+        {
+          "rows": [
+            "......ww........",
+            "....wwyyww......",
+            "....wwyyww......",
+            "......ww........",
+            ".....cccccc.....",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..cckkcccckkcc..",
+            "..cckkcccckkcc..",
+            "..crcccmmcccrc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cc.cc.cc.cc...",
+            "...c..c..c......",
+            "................"
+          ],
+          "ms": 2600
+        },
+        {
+          "rows": [
+            "......ww........",
+            "....wwyyww......",
+            "....wwyyww......",
+            "......ww........",
+            ".....cccccc.....",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cckkcccckkcc..",
+            "..crcccmmcccrc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cc.cc.cc.cc...",
+            "...c..c..c......",
+            "................"
+          ],
+          "ms": 140
+        }
+      ]
     }
   ]
 }

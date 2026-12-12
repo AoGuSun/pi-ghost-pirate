@@ -5,7 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE) [![License: CC BY-NC 4.0](https://img.shields.io/badge/art-CC%20BY--NC%204.0-lightgrey.svg)](LICENSE-ART) [![for pi](https://img.shields.io/badge/for-pi%20coding%20agent-blueviolet.svg)](https://pi.dev) [![showcase](https://img.shields.io/badge/showcase-online-brightgreen.svg)](https://aogusun.github.io/pi-ghost-pirate/docs/showcase/)
 A pixel-art mascot for the [Pi coding agent](https://pi.dev). A little ghost in a tricorn hat that sits in pi's startup header and changes expression with what the agent is doing.
 
-<img src="assets/png/hero.png" alt="Ghost Pirate, the pixel-art mascot: a pale ghost in a navy tricorn hat with a gold band" width="256" height="256">
+<img src="assets/png/hero.png" alt="Little Boo, the Ghost Pirate mascot: a round pale ghost with a navy tricorn hat, rosy cheeks and a small mouth" width="256" height="256">
 
 ## What it does · 功能
 
@@ -39,7 +39,7 @@ Copy the folder, not the single file. The extension looks for `assets/src/sprite
 | `/ghost auto` | Follow the agent state (default) |
 | `/ghost <state>` | Lock the ghost to one state, for example `/ghost error` |
 
-Any variant id also works: `/ghost captain`, `/ghost bandana`, `/ghost mini`, `/ghost lantern`.
+Any variant or Little Boo theme id also works: `/ghost captain`, `/ghost bandana`, `/ghost mini`, `/ghost lantern`, or one of the themes below such as `/ghost boo-santa`.
 
 ## States · 状态
 
@@ -62,6 +62,12 @@ The `waiting` and `sleeping` sprites are drawn and can be locked with `/ghost`, 
 ### The four variants
 
 ![Ghost Captain, Bandana Ghost, Little Boo and Lantern Ghost](assets/png/ghost-variants.png)
+
+### Little Boo in eight themes
+
+The same round ghost with a different hat for each occasion: Santa, birthday, pumpkin, bunny ears, graduation cap, beret, heart and flower.
+
+![Little Boo wearing a Santa hat, a party hat, a pumpkin, bunny ears, a graduation cap, a beret, a heart and a flower](assets/png/boo-themes.png)
 The showcase page has every state, every variant and three candidate designs: the Jolly Roger, the Ghost Pirate that was chosen, and the Kraken kept as a runner-up. It is a static site with no build step:
 
 ```sh

@@ -59,6 +59,8 @@ await commands.ghost.handler("error", ctx);
 assert.equal(label(), "出错");
 await commands.ghost.handler("lantern", ctx);
 assert.ok(label().length > 0, "变体也能固定");
+await commands.ghost.handler("boo-santa", ctx);
+assert.ok(label().includes("圣诞"), "主题造型也能固定");
 await commands.ghost.handler("auto", ctx);
 assert.equal(label(), "执行中", "auto 应回到跟随状态");
 

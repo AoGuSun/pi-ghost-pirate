@@ -155,16 +155,20 @@ def main():
     # 候选拼图只展示三个：骷髅旗、幽灵海盗（入选）、小海怪（备选，排在末尾）
     shown = [next(s for s in data["candidates"] if s["slug"] == slug) for slug in ("jolly-roger", "ghost", "kraken")]
     save(strip(shown, scale, scale * 2), "candidates.png")
-    # 主图：待命形象的第一帧（2x2 眼睛的原造型），放大一倍导出，用作 README 封面
-    hero = next(s for s in data["ghost"] if s["id"] == "idle")
+    # 主图：小幽灵（mini）的第一帧，放大一倍导出，用作 README 封面
+    hero = next(s for s in data["ghost"] if s["id"] == "mini")
     save(render(hero, hero["frames"][0], scale * 2), "hero.png")
+
+    # 小幽灵的 8 个主题造型：4 列 2 行
+    boos = [s for s in data["ghost"] if s["kind"] == "boo"]
+    save(grid(boos, scale, scale * 2, 4), "boo-themes.png")
 
     # 终端预览：7 种状态首帧，直接 cat 这个文件就能在终端看到幽灵
     with open(os.path.join(OUT, "terminal-preview.txt"), "w", encoding="utf-8") as f:
         for s in states:
             f.write(f"# {s['id']}\n")
             f.write("\n".join(terminal_lines(s, s["frames"][0])) + "\n\n")
-    print(f"export: {n} 帧 + 3 张拼图 + 主图 + 终端预览 -> assets/png（scale={scale}）")
+    print(f"export: {n} 帧 + 4 张拼图 + 主图 + 终端预览 -> assets/png（scale={scale}）")
 
 
 if __name__ == "__main__":

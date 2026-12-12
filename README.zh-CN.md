@@ -6,7 +6,7 @@
 
 [Pi coding agent](https://pi.dev) 的像素吉祥物。一只戴三角帽的小幽灵，坐在 pi 的启动头部，并随 agent 正在做的事情变换表情。
 
-<img src="assets/png/hero.png" alt="幽灵海盗主图：一只淡青色的小幽灵，戴藏青色三角帽，帽檐一圈金边" width="256" height="256">
+<img src="assets/png/hero.png" alt="小幽灵：圆滚滚的淡青色小幽灵，戴藏青色三角帽，两颊有腮红" width="256" height="256">
 
 ## What it does · 功能
 
@@ -40,7 +40,7 @@ ln -s "$PWD/extension" ~/.pi/agent/extensions/ghost-pirate
 | `/ghost auto` | 跟随 agent 状态（默认） |
 | `/ghost <状态>` | 把幽灵固定在某个状态，例如 `/ghost error` |
 
-变体的 id 同样可用：`/ghost captain`、`/ghost bandana`、`/ghost mini`、`/ghost lantern`。
+变体和小幽灵主题造型的 id 同样可用：`/ghost captain`、`/ghost bandana`、`/ghost mini`、`/ghost lantern`，或下文的任一主题，例如 `/ghost boo-santa`。
 
 ## States · 状态
 
@@ -63,6 +63,12 @@ ln -s "$PWD/extension" ~/.pi/agent/extensions/ghost-pirate
 ### 四个变体
 
 ![幽灵船长、头巾幽灵、小幽灵、提灯幽灵](assets/png/ghost-variants.png)
+
+### 小幽灵的八个主题造型
+
+同一只圆滚滚的小幽灵，换上不同的帽子，对应不同的场合：圣诞、生日、南瓜、兔耳、毕业帽、贝雷帽、爱心、花朵。
+
+![小幽灵分别戴着圣诞帽、生日帽、南瓜、兔耳、毕业帽、贝雷帽、爱心和花朵](assets/png/boo-themes.png)
 展示页包含所有状态、所有变体，以及三个候选形象：骷髅旗、最终入选的幽灵海盗，以及作为备选保留的小海怪。它是没有构建步骤的静态站点：
 
 ```sh

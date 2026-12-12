@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Build output that is regenerated from sources
+assets/gif/*.tmp/
+
+# OS / editor
+.DS_Store
+*.swp
+.vscode/
+.idea/
+
+# Local scratch
+/tmp/
+*.log

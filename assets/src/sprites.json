@@ -1,0 +1,1330 @@
+{
+  "brand": {
+    "coral": "#F09082",
+    "blue": "#4D9ABF",
+    "gold": "#F1BE58"
+  },
+  "candidates": [
+    {
+      "id": 1,
+      "slug": "captain-pi",
+      "name": "π 船长",
+      "en": "Captain Pi",
+      "tagline": "官方 logo 直接长出一张脸",
+      "desc": "π 字形本身就是身体：珊瑚粉横梁当脸，海蓝左腿是身躯，金黄短腿做成木桩假肢。识别成本最低——看到 π 就知道是 pi。",
+      "palette": {
+        "n": "#1F2A44",
+        "y": "#F1BE58",
+        "r": "#F09082",
+        "b": "#4D9ABF",
+        "k": "#14161C",
+        "w": "#FFFFFF"
+      },
+      "outline": "#8C3F35",
+      "frames": [
+        {
+          "rows": [
+            "................",
+            "................",
+            "....nnnn........",
+            "..nnnnnnnn......",
+            "..nnyyyynn......",
+            "..nnnnnnnnnnnn..",
+            "rrrrrrrrrrrrrrrr",
+            "rrkkrrrrrwwrrrrr",
+            "rrkkrrrrrwkrrrrr",
+            "rrrrrrrrrrrrrrrr",
+            "bbbbbbrrrrrrryy.",
+            "bbbbbbbbbrrryyy.",
+            "bbbbbbrrrrrrryy.",
+            "bbbbbbrrrrrrryy.",
+            "bbbbbb......yy..",
+            "................"
+          ],
+          "ms": 3000
+        },
+        {
+          "rows": [
+            "................",
+            "................",
+            "....nnnn........",
+            "..nnnnnnnn......",
+            "..nnyyyynn......",
+            "..nnnnnnnnnnnn..",
+            "rrrrrrrrrrrrrrrr",
+            "rrkkrrrrrrrrrrrr",
+            "rrkkrrrrrkkrrrrr",
+            "rrrrrrrrrrrrrrrr",
+            "bbbbbbrrrrrrryy.",
+            "bbbbbbbbbrrryyy.",
+            "bbbbbbrrrrrrryy.",
+            "bbbbbbrrrrrrryy.",
+            "bbbbbb......yy..",
+            "................"
+          ],
+          "ms": 3000
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "kraken",
+      "name": "小海怪",
+      "en": "Kraken",
+      "tagline": "从终端深处浮上来的章鱼",
+      "desc": "紫色小章鱼戴三角帽，四条触手在底部分开。触手暗示「很多只手同时干活」，适合多 agent 的意象。",
+      "palette": {
+        "n": "#1F2A44",
+        "y": "#F1BE58",
+        "p": "#5B4B8A",
+        "s": "#B9A7E0",
+        "k": "#14161C",
+        "w": "#FFFFFF"
+      },
+      "outline": "#2E2547",
+      "frames": [
+        {
+          "rows": [
+            "......nnnn......",
+            "....nnnnnnnn....",
+            "..nnnnnnnnnnnn..",
+            "..nnyyyyyyyynn..",
+            "..nnnnnnnnnnnn..",
+            "....pppppppp....",
+            "..pppppppppppp..",
+            ".ppkkppppppwwpp.",
+            ".ppkkppppppwkpp.",
+            ".pppppppppppppp.",
+            ".pppppppppppppp.",
+            ".pppppppppppppp.",
+            ".pp..pp..pp..pp.",
+            "..pp..pp..pp..pp",
+            "..ps..pp..pp....",
+            "......ps..ps...."
+          ],
+          "ms": 3000
+        },
+        {
+          "rows": [
+            "......nnnn......",
+            "....nnnnnnnn....",
+            "..nnnnnnnnnnnn..",
+            "..nnyyyyyyyynn..",
+            "..nnnnnnnnnnnn..",
+            "....pppppppp....",
+            "..pppppppppppp..",
+            ".ppkkpppppppppp.",
+            ".ppkkppppppkkpp.",
+            ".pppppppppppppp.",
+            ".pppppppppppppp.",
+            ".pppppppppppppp.",
+            "..pp..pp..pp..pp",
+            ".pp..pp..pp..pp.",
+            "....pp..pp..ps..",
+            "....ps..ps......"
+          ],
+          "ms": 3000
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "parrot",
+      "name": "独眼鹦鹉",
+      "en": "First Mate Parrot",
+      "tagline": "肩膀上的大副，会复述你的提示词",
+      "desc": "珊瑚粉头、海蓝身、金黄喙，三色正好对应官方 logo。面向右侧，像在盯着你的下一行输入。",
+      "palette": {
+        "n": "#1F2A44",
+        "y": "#F1BE58",
+        "r": "#F09082",
+        "b": "#4D9ABF",
+        "d": "#35738F",
+        "k": "#14161C",
+        "w": "#FFFFFF"
+      },
+      "outline": "#7A3B33",
+      "frames": [
+        {
+          "rows": [
+            ".......nnnn.....",
+            ".....nnnnnnnn...",
+            "....nnnnnnnnnn..",
+            "..nyyyyyyyyyyn..",
+            "...rrrrrrrrrrr..",
+            "..rrrrrrrrrrrrr.",
+            "..rrkkrrrwwrrrr.",
+            "..rrkkrrrwkrrrr.",
+            "..rrrrrrrrrrrrr.",
+            "...rrrrrryyyyy..",
+            "....rrrryyyy....",
+            "...bbbbbbbbbb...",
+            "..bbbbbbbbbbbb..",
+            "..bbddbbbbbbbb..",
+            "..bbddbbbbbbbb..",
+            "..ddbbbbbbbbbb.."
+          ],
+          "ms": 3000
+        },
+        {
+          "rows": [
+            ".......nnnn.....",
+            ".....nnnnnnnn...",
+            "....nnnnnnnnnn..",
+            "..nyyyyyyyyyyn..",
+            "...rrrrrrrrrrr..",
+            "..rrrrrrrrrrrrr.",
+            "..rrkkrrrrrrrrr.",
+            "..rrkkrrrkkrrrr.",
+            "..rrrrrrrrrrrrr.",
+            "...rrrrrryyyyy..",
+            "....rrrryyyy....",
+            "...bbbbbbbbbb...",
+            "..bbbbbbbbbbbb..",
+            "..bbddbbbbbbbb..",
+            "..bbddbbbbbbbb..",
+            "..ddbbbbbbbbbb.."
+          ],
+          "ms": 3000
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "jolly-roger",
+      "name": "骷髅旗",
+      "en": "Jolly Roger",
+      "tagline": "海盗旗本身成为向导",
+      "desc": "戴三角帽的骷髅，一只眼眶里有珊瑚色微光，下方交叉骨。最像「图标」的一版，缩到 16px 仍可辨认。",
+      "palette": {
+        "n": "#1F2A44",
+        "y": "#F1BE58",
+        "w": "#F4F1EA",
+        "k": "#14161C",
+        "r": "#F09082",
+        "l": "#C9C3B6"
+      },
+      "outline": "#3A3A44",
+      "frames": [
+        {
+          "rows": [
+            "......nnnn......",
+            "....nnnnnnnn....",
+            "..nnnnnnnnnnnn..",
+            "..nnyyyyyyyynn..",
+            "..nnnnnnnnnnnn..",
+            "...wwwwwwwwww...",
+            "..wwwwwwwwwwww..",
+            "..wwkkwwwwkkww..",
+            "..wwkkwwwwkrww..",
+            "..wwwwwwwwwwww..",
+            "...wwwwwwwwww...",
+            "....wwwwwwww....",
+            "....ww.ww.ww....",
+            ".ll.ww.ww.ww.ll.",
+            "..ll........ll..",
+            "....ll....ll...."
+          ],
+          "ms": 3000
+        },
+        {
+          "rows": [
+            "......nnnn......",
+            "....nnnnnnnn....",
+            "..nnnnnnnnnnnn..",
+            "..nnyyyyyyyynn..",
+            "..nnnnnnnnnnnn..",
+            "...wwwwwwwwww...",
+            "..wwwwwwwwwwww..",
+            "..wwkkwwwwkkww..",
+            "..wwkkwwwwkkww..",
+            "..wwwwwwwwwwww..",
+            "...wwwwwwwwww...",
+            "....wwwwwwww....",
+            "....ww.ww.ww....",
+            ".ll.ww.ww.ww.ll.",
+            "..ll........ll..",
+            "....ll....ll...."
+          ],
+          "ms": 3000
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "ghost",
+      "name": "幽灵海盗",
+      "en": "Ghost Pirate",
+      "tagline": "已退出会话，仍留在终端里",
+      "desc": "半透明的淡青色幽灵，帽檐一圈金边，尾巴分三缕。适合表达「会话记忆 / 后台子代理」。",
+      "palette": {
+        "n": "#1F2A44",
+        "y": "#F1BE58",
+        "c": "#D5EEF2",
+        "k": "#14161C",
+        "m": "#6F8F98"
+      },
+      "outline": "#6FA3AE",
+      "frames": [
+        {
+          "rows": [
+            "......nnnn......",
+            "....nnnnnnnn....",
+            "..nnnnnnnnnnnn..",
+            "..nnyyyyyyyynn..",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..cckkcccckkcc..",
+            "..cckkcccckkcc..",
+            "..cccccccccccc..",
+            "..cccccmmccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cc.ccc.cc.cc..",
+            "..c...cc....c...",
+            "................"
+          ],
+          "ms": 3000
+        },
+        {
+          "rows": [
+            "......nnnn......",
+            "....nnnnnnnn....",
+            "..nnnnnnnnnnnn..",
+            "..nnyyyyyyyynn..",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cckkcccckkcc..",
+            "..cccccccccccc..",
+            "..cccccmmccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cc.ccc.cc.cc..",
+            "....c...cc...c..",
+            "................"
+          ],
+          "ms": 3000
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "galleon",
+      "name": "海盗船",
+      "en": "Galleon",
+      "tagline": "整支 agent 就是一条船",
+      "desc": "白帆上印珊瑚色 π，黑旗、金边船身、蓝浪。唯一非角色方案，适合做产品启动页 / 关于页的静态标识。",
+      "palette": {
+        "k": "#14161C",
+        "w": "#F4F1EA",
+        "m": "#5A4634",
+        "r": "#F09082",
+        "h": "#8A5A3C",
+        "y": "#F1BE58",
+        "b": "#4D9ABF",
+        "c": "#CFE8F3"
+      },
+      "outline": "#2F3A4A",
+      "frames": [
+        {
+          "rows": [
+            ".......kk.......",
+            "......kwkk......",
+            ".......mm.......",
+            "....wwwwwww.....",
+            "...wwwwwwwww....",
+            "...wwwrrrwwww...",
+            "...wwwrwrwwww...",
+            "...wwwrwrwwww...",
+            "...wwwwwmmwwww..",
+            "..hhhhhhhhhhhh..",
+            ".hhhhhhhhhhhhhh.",
+            ".hyyyyyyyyyyyyh.",
+            ".hhhhhhhhhhhhhh.",
+            "..hhhhhhhhhhhh..",
+            "bb.cc.bb..cc.bb.",
+            ".bbbb..bbbb..bb."
+          ],
+          "ms": 3000
+        },
+        {
+          "rows": [
+            ".......kk.......",
+            "......kkwk......",
+            ".......mm.......",
+            "....wwwwwww.....",
+            "...wwwwwwwww....",
+            "...wwwrrrwwww...",
+            "...wwwrwrwwww...",
+            "...wwwrwrwwww...",
+            "...wwwwwmmwwww..",
+            "..hhhhhhhhhhhh..",
+            ".hhhhhhhhhhhhhh.",
+            ".hyyyyyyyyyyyyh.",
+            ".hhhhhhhhhhhhhh.",
+            "..hhhhhhhhhhhh..",
+            ".cc.bb.cbb.b.cc.",
+            "bb....bb..bb...."
+          ],
+          "ms": 3000
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "robot",
+      "name": "铁钩机器人",
+      "en": "Hookbot",
+      "tagline": "一个机器，一只铁钩",
+      "desc": "灰色机身、蓝色面罩，左眼是眼罩、右眼是闪烁光标，右手为银色铁钩。直接表达「编码 agent + 海盗」。",
+      "palette": {
+        "y": "#F1BE58",
+        "v": "#B8BFC9",
+        "n": "#1F2A44",
+        "b": "#2F6E8F",
+        "k": "#14161C",
+        "g": "#F09082",
+        "s": "#E6EBF0"
+      },
+      "outline": "#4A5566",
+      "frames": [
+        {
+          "rows": [
+            ".......yy.......",
+            ".......vv.......",
+            ".....nnnnnn.....",
+            "...nnnnnnnnnn...",
+            "..nnnnnnnnnnnn..",
+            "..nnyyyyyyyynn..",
+            "..vvvvvvvvvvvv..",
+            "..vbbbbbbbbbbv..",
+            "..vbbkkbbbbggbv.",
+            "..vbbbbbbbbbbv..",
+            "..vvvvvvvvvvvv..",
+            "...vvvvvvvvvv...",
+            "..vvvvvvvvvvvss.",
+            "..vvvvvvvvvv.ss.",
+            "...vv......vv...",
+            "...vv......vv..."
+          ],
+          "ms": 3000
+        },
+        {
+          "rows": [
+            ".......yy.......",
+            ".......vv.......",
+            ".....nnnnnn.....",
+            "...nnnnnnnnnn...",
+            "..nnnnnnnnnnnn..",
+            "..nnyyyyyyyynn..",
+            "..vvvvvvvvvvvv..",
+            "..vbbbbbbbbbbv..",
+            "..vbbkkbbbbbbgv.",
+            "..vbbbbbbbbbbv..",
+            "..vvvvvvvvvvvv..",
+            "...vvvvvvvvvv...",
+            "..vvvvvvvvvvvss.",
+            "..vvvvvvvvvv.ss.",
+            "...vv......vv...",
+            "...vv......vv..."
+          ],
+          "ms": 3000
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "captain",
+      "name": "络腮胡船长",
+      "en": "The Captain",
+      "tagline": "最经典的海盗剪影",
+      "desc": "三角帽 + 金边 + 帽徽，独眼罩，大胡子，藏青大衣。一眼即「海盗」，代价是与 pi 的关联最弱。",
+      "palette": {
+        "n": "#1F2A44",
+        "y": "#F1BE58",
+        "w": "#F4F1EA",
+        "f": "#E9B98E",
+        "k": "#14161C",
+        "d": "#6B5B4B"
+      },
+      "outline": "#3B3248",
+      "frames": [
+        {
+          "rows": [
+            "......nnnn......",
+            "....nnnnnnnn....",
+            "..nnnnnnnnnnnn..",
+            "..nnyyywwyyynn..",
+            "..nnnnnnnnnnnn..",
+            "....ffffffffff..",
+            "...ffffffffff...",
+            "...fkkfffwwfff..",
+            "...fkkfffwkfff..",
+            "...fffffffffff..",
+            "...ddddddddddd..",
+            "...ddddddddddd..",
+            "....ddddddddd...",
+            ".....ddddddd....",
+            "..nnnnnnnnnnnn..",
+            "..nnyyyyyyyynn.."
+          ],
+          "ms": 3000
+        },
+        {
+          "rows": [
+            "......nnnn......",
+            "....nnnnnnnn....",
+            "..nnnnnnnnnnnn..",
+            "..nnyyywwyyynn..",
+            "..nnnnnnnnnnnn..",
+            "....ffffffffff..",
+            "...ffffffffff...",
+            "...fkkfffwwfff..",
+            "...fkkffffff....",
+            "...fffffffffff..",
+            "...ddddddddddd..",
+            "...ddddddddddd..",
+            "....ddddddddd...",
+            ".....ddddddd....",
+            "..nnnnnnnnnnnn..",
+            "..nnyyyyyyyynn.."
+          ],
+          "ms": 3000
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "slug": "bandana",
+      "name": "红头巾水手",
+      "en": "Bandana Sailor",
+      "tagline": "珊瑚色头巾，品牌色戴在头上",
+      "desc": "珊瑚色波点头巾在右侧打结，深棕长发、金耳环、海蓝上衣配金腰带。比船长更轻、更亲和。",
+      "palette": {
+        "r": "#F09082",
+        "w": "#FFFFFF",
+        "h": "#4A3226",
+        "f": "#E9B98E",
+        "k": "#14161C",
+        "b": "#4D9ABF",
+        "y": "#F1BE58"
+      },
+      "outline": "#8C3F35",
+      "frames": [
+        {
+          "rows": [
+            "....rrrrrrrr....",
+            "..rrrrrrrrrrrr..",
+            "..rwwrrrwwrrrr..",
+            "..rrrrrrrrrrrr..",
+            "..rrrrrrrrrrrrrr",
+            ".hhffffffffffr..",
+            ".hhffkkfffwwfr..",
+            ".hhffkkfffwkfr..",
+            ".hhfffffffffff..",
+            ".hh.fffkkffff...",
+            ".hh.ffffffff....",
+            ".hh..bbbbbbbb...",
+            ".hh.bbbbbbbbbb..",
+            "....bbbbyybbbb..",
+            "....bbbbbbbbbb..",
+            "................"
+          ],
+          "ms": 3000
+        },
+        {
+          "rows": [
+            "....rrrrrrrr....",
+            "..rrrrrrrrrrrr..",
+            "..rwwrrrwwrrrr..",
+            "..rrrrrrrrrrrr..",
+            "..rrrrrrrrrrrrrr",
+            ".hhffffffffffr..",
+            ".hhffkkfffwwfr..",
+            ".hhffkkffffffr..",
+            ".hhfffffffffff..",
+            ".hh.fffkkffff...",
+            ".hh.ffffffff....",
+            ".hh..bbbbbbbb...",
+            ".hh.bbbbbbbbbb..",
+            "....bbbbyybbbb..",
+            "....bbbbbbbbbb..",
+            "................"
+          ],
+          "ms": 3000
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "slug": "duck",
+      "name": "海盗小鸭",
+      "en": "Pirate Duck",
+      "tagline": "橡皮鸭调试法的海盗版",
+      "desc": "金黄鸭身、橙色喙、三角帽与眼罩，漂在海蓝水面上。程序员文化梗，最轻松诙谐的一版。",
+      "palette": {
+        "n": "#1F2A44",
+        "y": "#F1BE58",
+        "o": "#E8743B",
+        "k": "#14161C",
+        "w": "#FFFFFF",
+        "b": "#4D9ABF",
+        "c": "#CFE8F3"
+      },
+      "outline": "#9A6A1C",
+      "frames": [
+        {
+          "rows": [
+            ".....nnnnnn.....",
+            "...nnnnnnnnnn...",
+            "..nnnnnnnnnnnn..",
+            "..nnyyyyyyyynn..",
+            "..nnnnnnnnnnnn..",
+            "....yyyyyyyy....",
+            "...yyyyyyyyyy...",
+            "...yykkyywwyy...",
+            "...yyyyyyywky...",
+            "...yyyyoooooy...",
+            "...yyyoooooo....",
+            ".yyyyyyyyyyyyy..",
+            ".yyyyyyyyyyyyyy.",
+            ".yyyyyyyyyyyyyy.",
+            "..yyyyyyyyyyyy..",
+            "bb.cbbb.cbbb.cbb"
+          ],
+          "ms": 3000
+        },
+        {
+          "rows": [
+            ".....nnnnnn.....",
+            "...nnnnnnnnnn...",
+            "..nnnnnnnnnnnn..",
+            "..nnyyyyyyyynn..",
+            "..nnnnnnnnnnnn..",
+            "....yyyyyyyy....",
+            "...yyyyyyyyyy...",
+            "...yykkyyyyyy...",
+            "...yyyyyyykkyy..",
+            "...yyyyoooooy...",
+            "...yyyoooooo....",
+            ".yyyyyyyyyyyyy..",
+            ".yyyyyyyyyyyyyy.",
+            ".yyyyyyyyyyyyyy.",
+            "..yyyyyyyyyyyy..",
+            ".cbbb.cbbb.cbb.c"
+          ],
+          "ms": 3000
+        }
+      ]
+    }
+  ],
+  "ghost": [
+    {
+      "id": "idle",
+      "kind": "state",
+      "order": 0,
+      "name": "待命",
+      "en": "idle",
+      "desc": "没有任务在跑，等待你输入。",
+      "palette": {
+        "n": "#1F2A44",
+        "y": "#F1BE58",
+        "c": "#D5EEF2",
+        "k": "#14161C",
+        "m": "#6F8F98",
+        "r": "#F09082",
+        "e": "#E05B4C",
+        "w": "#FFFFFF",
+        "s": "#C8D3DC"
+      },
+      "outline": "#6FA3AE",
+      "frames": [
+        {
+          "rows": [
+            "......nnnn......",
+            "....nnnnnnnn....",
+            "..nnnnnnnnnnnn..",
+            "..nnyyyyyyyynn..",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..cckkcccckkcc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccmmccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cc.ccc.cc.cc..",
+            "..c...cc....c...",
+            "................"
+          ],
+          "ms": 3000
+        },
+        {
+          "rows": [
+            "......nnnn......",
+            "....nnnnnnnn....",
+            "..nnnnnnnnnnnn..",
+            "..nnyyyyyyyynn..",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cckkcccckkcc..",
+            "..cccccccccccc..",
+            "..cccccmmccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cc.ccc.cc.cc..",
+            "..c...cc....c...",
+            "................"
+          ],
+          "ms": 140
+        }
+      ]
+    },
+    {
+      "id": "thinking",
+      "kind": "state",
+      "order": 1,
+      "name": "思考中",
+      "en": "thinking",
+      "desc": "模型正在推理，还没有调用工具。",
+      "palette": {
+        "n": "#1F2A44",
+        "y": "#F1BE58",
+        "c": "#D5EEF2",
+        "k": "#14161C",
+        "m": "#6F8F98",
+        "r": "#F09082",
+        "e": "#E05B4C",
+        "w": "#FFFFFF",
+        "s": "#C8D3DC"
+      },
+      "outline": "#6FA3AE",
+      "frames": [
+        {
+          "rows": [
+            "......nnnn...yy.",
+            "....nnnnnnnn..y.",
+            "..nnnnnnnnnnnn.y",
+            "..nnyyyyyyyynn..",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..cckkcccccccc..",
+            "..cckkcccckkcc..",
+            "..cccccccccccc..",
+            "..cccccmmccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cc.ccc.cc.cc..",
+            "..c...cc....c...",
+            "................"
+          ],
+          "ms": 700
+        },
+        {
+          "rows": [
+            "......nnnn....yy",
+            "....nnnnnnnn.y..",
+            "..nnnnnnnnnnnn..",
+            "..nnyyyyyyyynn..",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cckkcccckkcc..",
+            "..cccccccccccc..",
+            "..cccccmmccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cc.ccc.cc.cc..",
+            "..c...cc....c...",
+            "................"
+          ],
+          "ms": 700
+        }
+      ]
+    },
+    {
+      "id": "working",
+      "kind": "state",
+      "order": 2,
+      "name": "执行中",
+      "en": "working",
+      "desc": "正在调用工具：读文件、跑命令。",
+      "palette": {
+        "n": "#1F2A44",
+        "y": "#F1BE58",
+        "c": "#D5EEF2",
+        "k": "#14161C",
+        "m": "#6F8F98",
+        "r": "#F09082",
+        "e": "#E05B4C",
+        "w": "#FFFFFF",
+        "s": "#C8D3DC"
+      },
+      "outline": "#6FA3AE",
+      "frames": [
+        {
+          "rows": [
+            "......nnnn......",
+            "....nnnnnnnn....",
+            "..nnnnnnnnnnnn..",
+            "..nnyyyyyyyynn..",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..cckkccccyycc..",
+            "..cckkcccccccc..",
+            ".mccccccccccccm.",
+            "..cccccmmccccc..",
+            ".mccccccccccccm.",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cc.ccc.cc.cc..",
+            "..c...cc....c...",
+            "................"
+          ],
+          "ms": 220
+        },
+        {
+          "rows": [
+            "......nnnn......",
+            "....nnnnnnnn....",
+            "..nnnnnnnnnnnn..",
+            "..nnyyyyyyyynn..",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..cckkcccccccc..",
+            ".mcckkccccyyccm.",
+            "..cccccccccccc..",
+            "..cccccmmccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cc.ccc.cc.cc..",
+            "..c...cc....c...",
+            "................"
+          ],
+          "ms": 220
+        }
+      ]
+    },
+    {
+      "id": "waiting",
+      "kind": "state",
+      "order": 3,
+      "name": "等待输入",
+      "en": "waiting",
+      "desc": "需要你确认，或需要你补充信息。",
+      "palette": {
+        "n": "#1F2A44",
+        "y": "#F1BE58",
+        "c": "#D5EEF2",
+        "k": "#14161C",
+        "m": "#6F8F98",
+        "r": "#F09082",
+        "e": "#E05B4C",
+        "w": "#FFFFFF",
+        "s": "#C8D3DC"
+      },
+      "outline": "#6FA3AE",
+      "frames": [
+        {
+          "rows": [
+            "......nnnn......",
+            "....nnnnnnnn.y.y",
+            "..nnnnnnnnnnnn..",
+            "..nnyyyyyyyynn..",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..cckkcccckkcc..",
+            "..cccccccccccc..",
+            "..ccccmmmccccc..",
+            "..ccccmkmcccccc.",
+            "..ccccmmmccccc..",
+            "..ccccccccccccc.",
+            "..cccccccccccc..",
+            "..cc.ccc.cc.cc..",
+            "..c...cc....c...",
+            "................"
+          ],
+          "ms": 600
+        },
+        {
+          "rows": [
+            "......nnnn..y.y.",
+            "....nnnnnnnn....",
+            "..nnnnnnnnnnnn..",
+            "..nnyyyyyyyynn..",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cckkcccckkcc..",
+            "..ccccmmmccccc..",
+            "..ccccmkmcccccc.",
+            "..ccccmmmccccc..",
+            "..ccccccccccccc.",
+            "..cccccccccccc..",
+            "..cc.ccc.cc.cc..",
+            "..c...cc....c...",
+            "................"
+          ],
+          "ms": 600
+        }
+      ]
+    },
+    {
+      "id": "success",
+      "kind": "state",
+      "order": 4,
+      "name": "完成",
+      "en": "success",
+      "desc": "任务完成，验证全部通过。",
+      "palette": {
+        "n": "#1F2A44",
+        "y": "#F1BE58",
+        "c": "#D5EEF2",
+        "k": "#14161C",
+        "m": "#6F8F98",
+        "r": "#F09082",
+        "e": "#E05B4C",
+        "w": "#FFFFFF",
+        "s": "#C8D3DC"
+      },
+      "outline": "#6FA3AE",
+      "frames": [
+        {
+          "rows": [
+            ".y....nnnn....y.",
+            "....nnnnnnnn....",
+            "..nnnnnnnnnnnn..",
+            "..nnyyyyyyyynn..",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cckkcccckkcc..",
+            "..crccccccccrc..",
+            "..cccmmmmmmccc..",
+            "..cccccmmccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cc.ccc.cc.cc..",
+            "..c...cc....c...",
+            "................"
+          ],
+          "ms": 900
+        },
+        {
+          "rows": [
+            "......nnnn......",
+            "..y.nnnnnnnn.y..",
+            "..nnnnnnnnnnnn..",
+            "..nnyyyyyyyynn..",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..cckkcccckkcc..",
+            "..cckkcccckkcc..",
+            "..cccccccccccc..",
+            "..cccmmmmmmccc..",
+            "..cccccmmccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cc.ccc.cc.cc..",
+            "..c...cc....c...",
+            "................"
+          ],
+          "ms": 700
+        }
+      ]
+    },
+    {
+      "id": "error",
+      "kind": "state",
+      "order": 5,
+      "name": "出错",
+      "en": "error",
+      "desc": "命令失败，或验证没有通过。",
+      "palette": {
+        "n": "#1F2A44",
+        "y": "#F1BE58",
+        "c": "#D5EEF2",
+        "k": "#14161C",
+        "m": "#6F8F98",
+        "r": "#F09082",
+        "e": "#E05B4C",
+        "w": "#FFFFFF",
+        "s": "#C8D3DC"
+      },
+      "outline": "#6FA3AE",
+      "frames": [
+        {
+          "rows": [
+            "......nnnn......",
+            "....nnnnnnnn....",
+            "..nnnnnnnnnnnn..",
+            "..nnyyyyyyyynn..",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..cceecccceecc..",
+            "..cceecccceecc..",
+            "..cccccccceecc..",
+            "..ccccmccmcccc..",
+            "..cccccmmccccc..",
+            "..cccccccccccc..",
+            "..ccc.ccc.cccc..",
+            "..cc.ccc.cc.cc..",
+            "..c...cc....c...",
+            "................"
+          ],
+          "ms": 260
+        },
+        {
+          "rows": [
+            "......nnnn......",
+            "....nnnnnnnn....",
+            "..nnnnnnnnnnnn.e",
+            "..nnyyyyyyyynn.e",
+            "...cccccccccc.e.",
+            "..cccccccccccc..",
+            "..cceecccceecc.e",
+            "..cceecccceecc..",
+            "..cccccccceecc..",
+            "..ccccmccmcccc..",
+            "..cccccmmccccc..",
+            "..cccccccccccc..",
+            "..ccc.ccc.cccc..",
+            "..cc.ccc.cc.cc..",
+            "..c...cc....c...",
+            "................"
+          ],
+          "ms": 260
+        }
+      ]
+    },
+    {
+      "id": "sleeping",
+      "kind": "state",
+      "order": 6,
+      "name": "休眠",
+      "en": "sleeping",
+      "desc": "会话闲置很久，或进程挂在后台。",
+      "palette": {
+        "n": "#1F2A44",
+        "y": "#F1BE58",
+        "c": "#D5EEF2",
+        "k": "#14161C",
+        "m": "#6F8F98",
+        "r": "#F09082",
+        "e": "#E05B4C",
+        "w": "#FFFFFF",
+        "s": "#C8D3DC"
+      },
+      "outline": "#6FA3AE",
+      "frames": [
+        {
+          "rows": [
+            "rrr...nnnn......",
+            "r.r.nnnnnnnn....",
+            "..nnnnnnnnnnnn..",
+            "..nnyyyyyyyynn..",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cckkcccckkcc..",
+            "..cccccccccccc..",
+            "..cccccmmccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cc.ccc.cc.cc..",
+            "..c...cc....c...",
+            "................"
+          ],
+          "ms": 1400
+        },
+        {
+          "rows": [
+            "......nnnn..rrr.",
+            "....nnnnnnnnr.r.",
+            "..nnnnnnnnnnnn..",
+            "..nnyyyyyyyynn..",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cckkcccckkcc..",
+            "..cccccccccccc..",
+            "..cccccmmccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cc.ccc.cc.cc..",
+            "..c...cc....c...",
+            "................"
+          ],
+          "ms": 1400
+        }
+      ]
+    },
+    {
+      "id": "captain",
+      "kind": "variant",
+      "order": 7,
+      "name": "幽灵船长",
+      "en": "Ghost Captain",
+      "desc": "帽檐更宽更厚，藏青眼罩带横贯全脸，右侧金耳环与银色铁钩，一撇胡子。几个变体里最有「船长」气场。",
+      "palette": {
+        "n": "#1F2A44",
+        "y": "#F1BE58",
+        "c": "#D5EEF2",
+        "k": "#14161C",
+        "m": "#6F8F98",
+        "r": "#F09082",
+        "e": "#E05B4C",
+        "w": "#FFFFFF",
+        "s": "#C8D3DC"
+      },
+      "outline": "#6FA3AE",
+      "frames": [
+        {
+          "rows": [
+            ".....nnnnnn.....",
+            "...nnnnnnnnnn...",
+            ".nnnnnnnnnnnnnn.",
+            ".nnyyyyyyyyyynn.",
+            "..nnnnnnnnnnnn..",
+            "...cccccccccc...",
+            "..nnkknnnnnnnn..",
+            "..cckkcccckkcc..",
+            "..ccccccccccccy.",
+            "..cccccmmcccccy.",
+            "..cccmmmmmmcccs.",
+            "..ccccccccccccss",
+            "..cccccccccccc.s",
+            "..cc.ccc.cc.cc.s",
+            "..c...cc....c...",
+            "................"
+          ],
+          "ms": 3000
+        },
+        {
+          "rows": [
+            ".....nnnnnn.....",
+            "...nnnnnnnnnn...",
+            ".nnnnnnnnnnnnnn.",
+            ".nnyyyyyyyyyynn.",
+            "..nnnnnnnnnnnn..",
+            "...cccccccccc...",
+            "..nnkknnnnnnnn..",
+            "..cckkcccccccc..",
+            "..ccccccccccccy.",
+            "..cccccmmcccccy.",
+            "..cccmmmmmmcccs.",
+            "..ccccccccccccss",
+            "..cccccccccccc.s",
+            "..cc.ccc.cc.cc.s",
+            "..c...cc....c...",
+            "................"
+          ],
+          "ms": 140
+        }
+      ]
+    },
+    {
+      "id": "bandana",
+      "kind": "variant",
+      "order": 8,
+      "name": "头巾幽灵",
+      "en": "Bandana Ghost",
+      "desc": "珊瑚色波点头巾在右侧打结，把品牌色戴在头上。比三角帽更轻快，像甲板上的年轻水手。",
+      "palette": {
+        "n": "#1F2A44",
+        "y": "#F1BE58",
+        "c": "#D5EEF2",
+        "k": "#14161C",
+        "m": "#6F8F98",
+        "r": "#F09082",
+        "e": "#E05B4C",
+        "w": "#FFFFFF",
+        "s": "#C8D3DC"
+      },
+      "outline": "#6FA3AE",
+      "frames": [
+        {
+          "rows": [
+            "....rrrrrrrr....",
+            "..rrrrrrrrrrrr..",
+            "..rrwwrrrrwwrr..",
+            "..rrrrrrrrrrrrrr",
+            "...cccccccccrrr.",
+            "..ccccccccccccr.",
+            "..cckkcccckkcc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccmmccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cc.ccc.cc.cc..",
+            "..c...cc....c...",
+            "................"
+          ],
+          "ms": 3000
+        },
+        {
+          "rows": [
+            "....rrrrrrrr....",
+            "..rrrrrrrrrrrr..",
+            "..rrwwrrrrwwrr..",
+            "..rrrrrrrrrrrrrr",
+            "...cccccccccrrr.",
+            "..ccccccccccccr.",
+            "..cccccccccccc..",
+            "..cckkcccckkcc..",
+            "..cccccccccccc..",
+            "..cccccmmccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cc.ccc.cc.cc..",
+            "..c...cc....c...",
+            "................"
+          ],
+          "ms": 140
+        }
+      ]
+    },
+    {
+      "id": "mini",
+      "kind": "variant",
+      "order": 9,
+      "name": "小幽灵",
+      "en": "Little Boo",
+      "desc": "身体更矮更圆，眼睛放大成 2×2，带珊瑚色腮红。适合做加载中的小图标，或子代理的化身。",
+      "palette": {
+        "n": "#1F2A44",
+        "y": "#F1BE58",
+        "c": "#D5EEF2",
+        "k": "#14161C",
+        "m": "#6F8F98",
+        "r": "#F09082",
+        "e": "#E05B4C",
+        "w": "#FFFFFF",
+        "s": "#C8D3DC"
+      },
+      "outline": "#6FA3AE",
+      "frames": [
+        {
+          "rows": [
+            "................",
+            "................",
+            "......nnnn......",
+            "....nnnnnnnn....",
+            ".....cccccc.....",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..cckkcccckkcc..",
+            "..cckkcccckkcc..",
+            "..crcccmmcccrc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cc.cc.cc.cc...",
+            "...c..c..c......",
+            "................"
+          ],
+          "ms": 2600
+        },
+        {
+          "rows": [
+            "................",
+            "................",
+            "......nnnn......",
+            "....nnnnnnnn....",
+            ".....cccccc.....",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cckkcccckkcc..",
+            "..crcccmmcccrc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cc.cc.cc.cc...",
+            "...c..c..c......",
+            "................"
+          ],
+          "ms": 140
+        }
+      ]
+    },
+    {
+      "id": "lantern",
+      "kind": "variant",
+      "order": 10,
+      "name": "提灯幽灵",
+      "en": "Lantern Ghost",
+      "desc": "手里提一盏金灯，灯芯一明一暗。像深夜机房里替你照着日志的人，适合「长任务在后台跑」的场景。",
+      "palette": {
+        "n": "#1F2A44",
+        "y": "#F1BE58",
+        "c": "#D5EEF2",
+        "k": "#14161C",
+        "m": "#6F8F98",
+        "r": "#F09082",
+        "e": "#E05B4C",
+        "w": "#FFFFFF",
+        "s": "#C8D3DC"
+      },
+      "outline": "#6FA3AE",
+      "frames": [
+        {
+          "rows": [
+            "......nnnn......",
+            "....nnnnnnnn....",
+            "..nnnnnnnnnnnn..",
+            "..nnyyyyyyyynn..",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..cckkcccckkcc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccmmccccc..",
+            "..cccccccccccss.",
+            "..ccccccccccc.s.",
+            "..ccccccccccc.yy",
+            "..ccccccccccc.yw",
+            "..cc.ccc.cc.cc..",
+            "................"
+          ],
+          "ms": 2600
+        },
+        {
+          "rows": [
+            "......nnnn......",
+            "....nnnnnnnn....",
+            "..nnnnnnnnnnnn..",
+            "..nnyyyyyyyynn..",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cckkcccckkcc..",
+            "..cccccccccccc..",
+            "..cccccmmccccc..",
+            "..cccccccccccss.",
+            "..ccccccccccc.s.",
+            "..ccccccccccc.yy",
+            "..ccccccccccc.wy",
+            "..cc.ccc.cc.cc..",
+            "................"
+          ],
+          "ms": 140
+        }
+      ]
+    }
+  ]
+}

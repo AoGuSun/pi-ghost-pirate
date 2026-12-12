@@ -8,7 +8,7 @@
  * This file is the MIT-licensed code that draws it.
  */
 import type { ExtensionAPI, Theme } from "@earendil-works/pi-coding-agent";
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -18,7 +18,18 @@ type State = "idle" | "thinking" | "working" | "waiting" | "success" | "error" |
 
 const SIZE = 16;
 const here = dirname(fileURLToPath(import.meta.url));
-const data = JSON.parse(readFileSync(join(here, "..", "assets", "src", "sprites.json"), "utf8")) as { ghost: Ghost[] };
+
+/** 像素数据的候选位置：从仓库直接加载、把扩展目录装进 pi、把单个文件放进 pi 的扩展目录。 */
+const SPRITE_CANDIDATES = [
+	join(here, "..", "assets", "src", "sprites.json"),
+	join(here, "..", "..", "assets", "src", "sprites.json"),
+	join(here, "..", "..", "..", "assets", "src", "sprites.json"),
+];
+const spritesPath = SPRITE_CANDIDATES.find((p) => existsSync(p));
+if (!spritesPath) {
+	throw new Error(`ghost-pirate: 找不到 assets/src/sprites.json，已尝试：${SPRITE_CANDIDATES.join(", ")}`);
+}
+const data = JSON.parse(readFileSync(spritesPath, "utf8")) as { ghost: Ghost[] };
 const GHOSTS: Record<string, Ghost> = Object.fromEntries(data.ghost.map((g) => [g.id, g]));
 
 // pi 的 theme.fg / theme.bg 只接受主题语义色；具体颜色要通过 theme.colors 换算，

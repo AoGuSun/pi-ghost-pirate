@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ghost Pirate · pi 的像素吉祥物</title>
+<meta name="description" content="Ghost Pirate 是 Pi coding agent 的像素吉祥物：7 种工作状态、4 个变体，附一个把它装进 pi 的扩展。">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="wrap top">
+  <div>
+    <h1>Ghost Pirate</h1>
+    <p class="sub">Pi coding agent 的像素吉祥物。16 × 16，跟随 agent 的工作状态换表情。</p>
+  </div>
+  <div class="actions">
+    <button class="btn" id="pause" type="button">暂停动画</button>
+    <button class="btn" id="theme" type="button">切换深浅</button>
+    <a class="btn" href="https://github.com/AoGuSun/pi-ghost-pirate">GitHub</a>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="stage" id="demo-big"><canvas data-size="320" width="288" height="288" role="img" aria-label="幽灵海盗当前状态的大图"></canvas></div>
+    <div class="side">
+      <p class="eyebrow">状态演示</p>
+      <h2 id="demo-title"><span id="demo-label">待命</span></h2>
+      <p id="demo-when" class="sub"></p>
+      <div class="term" aria-label="终端标题栏示意">
+        <div class="bar">
+          <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="mono">~/project — pi</span>
+          <canvas id="demo-small" data-size="16" width="16" height="16" aria-hidden="true"></canvas>
+        </div>
+        <div class="body mono">
+          <div><span class="p">π ›</span> 跑一下测试</div>
+          <div class="dim">⏺ npm test</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="states-title">
+    <h3 id="states-title" class="sec">7 种工作状态</h3>
+    <div class="grid states" role="group" aria-label="选择要演示的状态">
+      <button class="gcard" type="button" data-demo-btn="idle" data-ghost="idle"><canvas data-size="128" width="128" height="128" aria-hidden="true"></canvas><span>待命</span></button>
+      <button class="gcard" type="button" data-demo-btn="thinking" data-ghost="thinking"><canvas data-size="128" width="128" height="128" aria-hidden="true"></canvas><span>思考中</span></button>
+      <button class="gcard" type="button" data-demo-btn="working" data-ghost="working"><canvas data-size="128" width="128" height="128" aria-hidden="true"></canvas><span>执行中</span></button>
+      <button class="gcard" type="button" data-demo-btn="waiting" data-ghost="waiting"><canvas data-size="128" width="128" height="128" aria-hidden="true"></canvas><span>等待输入</span></button>
+      <button class="gcard" type="button" data-demo-btn="success" data-ghost="success"><canvas data-size="128" width="128" height="128" aria-hidden="true"></canvas><span>完成</span></button>
+      <button class="gcard" type="button" data-demo-btn="error" data-ghost="error"><canvas data-size="128" width="128" height="128" aria-hidden="true"></canvas><span>出错</span></button>
+      <button class="gcard" type="button" data-demo-btn="sleeping" data-ghost="sleeping"><canvas data-size="128" width="128" height="128" aria-hidden="true"></canvas><span>休眠</span></button>
+    </div>
+  </section>
+
+  <section aria-labelledby="install-title">
+    <h3 id="install-title" class="sec">装进 pi</h3>
+    <p class="sub">扩展把幽灵放进 pi 的启动头部，并跟随 agent 状态切换：<code>agent_start</code> 后思考，调用工具时执行，工具报错时出错，结束后显示完成。</p>
+    <pre class="mono"><code>git clone https://github.com/AoGuSun/pi-ghost-pirate
+cd pi-ghost-pirate
+pi -e ./extension/ghost.ts</code></pre>
+    <p class="sub">在 pi 里输入 <code>/ghost error</code> 可固定为某个状态，<code>/ghost auto</code> 回到跟随。需要 Node 22 以上，因为扩展通过 <code>import.meta.url</code> 读取像素数据。</p>
+  </section>
+
+  <section aria-labelledby="variants-title">
+    <h3 id="variants-title" class="sec">4 个变体</h3>
+    <div class="grid variants">
+      <article class="card" data-ghost="captain"><div class="thumb"><canvas data-size="128" width="128" height="128" role="img" aria-label="幽灵船长"></canvas></div><h4>幽灵船长</h4><p>宽帽檐、横贯全脸的眼罩带、金耳环与铁钩。</p></article>
+      <article class="card" data-ghost="bandana"><div class="thumb"><canvas data-size="128" width="128" height="128" role="img" aria-label="头巾幽灵"></canvas></div><h4>头巾幽灵</h4><p>珊瑚色波点头巾，把品牌色戴在头上。</p></article>
+      <article class="card" data-ghost="mini"><div class="thumb"><canvas data-size="128" width="128" height="128" role="img" aria-label="小幽灵"></canvas></div><h4>小幽灵</h4><p>更矮更圆，适合做加载图标。</p></article>
+      <article class="card" data-ghost="lantern"><div class="thumb"><canvas data-size="128" width="128" height="128" role="img" aria-label="提灯幽灵"></canvas></div><h4>提灯幽灵</h4><p>提一盏金灯，灯芯一明一暗。</p></article>
+    </div>
+  </section>
+
+  <section aria-labelledby="candidates-title">
+    <h3 id="candidates-title" class="sec">落选的候选形象</h3>
+    <p class="sub">选定幽灵海盗之前画过的 10 个海盗方向，留作设计过程记录。</p>
+    <div class="grid candidates">
+      <article class="card" data-candidate="1"><div class="thumb"><canvas data-size="96" width="96" height="96" role="img" aria-label="π 船长"></canvas></div><h4>π 船长</h4></article>
+      <article class="card" data-candidate="2"><div class="thumb"><canvas data-size="96" width="96" height="96" role="img" aria-label="小海怪"></canvas></div><h4>小海怪</h4></article>
+      <article class="card" data-candidate="3"><div class="thumb"><canvas data-size="96" width="96" height="96" role="img" aria-label="独眼鹦鹉"></canvas></div><h4>独眼鹦鹉</h4></article>
+      <article class="card" data-candidate="4"><div class="thumb"><canvas data-size="96" width="96" height="96" role="img" aria-label="骷髅旗"></canvas></div><h4>骷髅旗</h4></article>
+      <article class="card" data-candidate="5"><div class="thumb"><canvas data-size="96" width="96" height="96" role="img" aria-label="幽灵海盗"></canvas></div><h4>幽灵海盗（入选）</h4></article>
+      <article class="card" data-candidate="6"><div class="thumb"><canvas data-size="96" width="96" height="96" role="img" aria-label="海盗船"></canvas></div><h4>海盗船</h4></article>
+      <article class="card" data-candidate="7"><div class="thumb"><canvas data-size="96" width="96" height="96" role="img" aria-label="铁钩机器人"></canvas></div><h4>铁钩机器人</h4></article>
+      <article class="card" data-candidate="8"><div class="thumb"><canvas data-size="96" width="96" height="96" role="img" aria-label="络腮胡船长"></canvas></div><h4>络腮胡船长</h4></article>
+      <article class="card" data-candidate="9"><div class="thumb"><canvas data-size="96" width="96" height="96" role="img" aria-label="红头巾水手"></canvas></div><h4>红头巾水手</h4></article>
+      <article class="card" data-candidate="10"><div class="thumb"><canvas data-size="96" width="96" height="96" role="img" aria-label="海盗小鸭"></canvas></div><h4>海盗小鸭</h4></article>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p>代码以 MIT 许可发布，形象与美术资产以 CC BY-NC 4.0 许可发布。<a href="https://github.com/AoGuSun/pi-ghost-pirate/blob/main/LICENSE.md">许可说明</a></p>
+  <p>“pi” 指 Earendil Works 的 Pi coding agent。本项目与该方无关联，也未获其背书。</p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

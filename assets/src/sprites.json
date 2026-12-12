@@ -73,6 +73,7 @@
       "en": "Kraken",
       "tagline": "从终端深处浮上来的章鱼",
       "desc": "紫色小章鱼戴三角帽，四条触手在底部分开。触手暗示「很多只手同时干活」，适合多 agent 的意象。",
+      "runnerUp": true,
       "palette": {
         "n": "#1F2A44",
         "y": "#F1BE58",

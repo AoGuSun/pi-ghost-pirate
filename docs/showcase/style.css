@@ -178,6 +178,19 @@ section { margin-bottom: 48px; }
 }
 .card .thumb { display: grid; place-items: center; }
 .card h4 { margin: 0; font-size: 15px; }
+.card.is-runner-up { border-color: var(--accent); }
+.card.is-chosen { border-color: var(--ink); }
+.badge {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 7px;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 400;
+  vertical-align: 1px;
+}
 .card p { margin: 0; font-size: 13px; color: var(--muted); }
 
 pre {

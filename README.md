@@ -1,17 +1,20 @@
-# Ghost Pirate
+# Ghost Pirate · 幽灵海盗
 
+**English** · [简体中文](README.zh-CN.md)
+
+[![License: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE) [![License: CC BY-NC 4.0](https://img.shields.io/badge/art-CC%20BY--NC%204.0-lightgrey.svg)](LICENSE-ART) [![for pi](https://img.shields.io/badge/for-pi%20coding%20agent-blueviolet.svg)](https://pi.dev) [![showcase](https://img.shields.io/badge/showcase-online-brightgreen.svg)](https://aogusun.github.io/pi-ghost-pirate/docs/showcase/)
 A pixel-art mascot for the [Pi coding agent](https://pi.dev). A little ghost in a tricorn hat that sits in pi's startup header and changes expression with what the agent is doing.
 
-![The seven working states of the Ghost Pirate](assets/png/ghost-states.png)
+<img src="assets/png/hero.png" alt="Ghost Pirate, the pixel-art mascot: a pale ghost in a navy tricorn hat with a gold band" width="256" height="256">
 
-## What it does
+## What it does · 功能
 
 - **7 working states** driven by pi's agent events: idle, thinking, working, waiting, success, error, sleeping.
 - **4 variants**: Ghost Captain, Bandana Ghost, Little Boo, Lantern Ghost.
 - **16 × 16 sprites** drawn with terminal half-block characters, so it needs no image support in the terminal.
 - **Truecolor or 256 colors**, chosen from `COLORTERM`.
 
-## Install
+## Install · 安装
 
 Requires a working pi installation.
 
@@ -29,7 +32,7 @@ ln -s "$PWD/extension" ~/.pi/agent/extensions/ghost-pirate
 
 Copy the folder, not the single file. The extension looks for `assets/src/sprites.json` next to its own folder, then two and three levels up, so a symlink or a copy of the whole repository both work.
 
-## Commands
+## Commands · 命令
 
 | Command | Effect |
 |---|---|
@@ -38,7 +41,7 @@ Copy the folder, not the single file. The extension looks for `assets/src/sprite
 
 Any variant id also works: `/ghost captain`, `/ghost bandana`, `/ghost mini`, `/ghost lantern`.
 
-## States
+## States · 状态
 
 | State | Shown when | Looks like |
 |---|---|---|
@@ -52,11 +55,14 @@ Any variant id also works: `/ghost captain`, `/ghost bandana`, `/ghost mini`, `/
 
 The `waiting` and `sleeping` sprites are drawn and can be locked with `/ghost`, but the extension does not switch to them on its own yet. See [Roadmap](#roadmap).
 
-## Showcase
+![Idle, thinking, working, waiting, success, error and sleeping](assets/png/ghost-states.png)
 
-![The four variants](assets/png/ghost-variants.png)
+## Showcase · 展示
 
-The showcase page has every state, every variant and the ten candidate designs that were not chosen. It is a static site with no build step:
+### The four variants
+
+![Ghost Captain, Bandana Ghost, Little Boo and Lantern Ghost](assets/png/ghost-variants.png)
+The showcase page has every state, every variant and three candidate designs: the Jolly Roger, the Ghost Pirate that was chosen, and the Kraken kept as a runner-up. It is a static site with no build step:
 
 ```sh
 python3 -m http.server 8765
@@ -65,9 +71,12 @@ python3 -m http.server 8765
 
 It needs a local server because the page fetches `assets/src/sprites.json` as a module.
 
-![The ten candidate designs](assets/png/candidates.png)
+### The three candidate designs
 
-## Repository layout
+The Jolly Roger, the Ghost Pirate that was chosen, and the Kraken kept as a runner-up.
+
+![The Jolly Roger, the Ghost Pirate and the Kraken](assets/png/candidates.png)
+## Repository layout · 目录结构
 
 ```
 assets/src/sprites.json   every sprite and frame: the only source of truth for the art
@@ -77,7 +86,7 @@ docs/showcase/            the showcase site
 tools/                    validation, export and tests
 ```
 
-## Development
+## Development · 开发
 
 ```sh
 node tools/validate.js          # check every sprite is 16x16 and its colors are defined
@@ -88,13 +97,13 @@ node tools/test-timing.mjs      # frame timing and state machine, about 19 secon
 
 To change a sprite, edit `assets/src/sprites.json`, run `validate.js`, then `export.py`. Each character in a row is a palette key and `.` is transparent. Each frame carries its own duration in milliseconds.
 
-## Roadmap
+## Roadmap · 后续计划
 
 - Switch to `waiting` when pi shows a confirmation dialog.
 - Switch to `sleeping` after a long idle period.
 - A smaller footer sprite that sits next to the prompt.
 
-## License
+## License · 许可
 
 Code is released under the [MIT License](LICENSE). The Ghost Pirate character and all artwork, including the pixel matrices in `assets/src/sprites.json` and every image in `assets/png/`, are released under [CC BY-NC 4.0](LICENSE-ART): share and adapt with attribution, for non-commercial use. For commercial use of the character please open an issue. See [LICENSE.md](LICENSE.md) for the boundary between the two.
 

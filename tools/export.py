@@ -6,7 +6,7 @@
   ghost/<id>-<frame>.png             每个幽灵形象的每一帧（含 1px 描边）
   ghost-states.png                  7 种工作状态的首帧横向拼成一张
   ghost-variants.png                4 个变体的首帧横向拼成一张
-  candidates.png                    10 个候选形象的首帧拼成网格
+  candidates.png                    骷髅旗、幽灵海盗、小海怪三个候选形象的首帧横向拼成一张
   terminal-preview.txt              终端里的实际画法（半块字符 + 256 色），供人眼比对
 
 只依赖 Pillow。用法：python3 tools/export.py [scale]
@@ -152,14 +152,19 @@ def main():
     variants = [s for s in data["ghost"] if s["kind"] == "variant"]
     save(strip(states, scale, scale * 2), "ghost-states.png")
     save(strip(variants, scale, scale * 2), "ghost-variants.png")
-    save(grid(data["candidates"], scale, scale * 2, 5), "candidates.png")
+    # 候选拼图只展示三个：骷髅旗、幽灵海盗（入选）、小海怪（备选，排在末尾）
+    shown = [next(s for s in data["candidates"] if s["slug"] == slug) for slug in ("jolly-roger", "ghost", "kraken")]
+    save(strip(shown, scale, scale * 2), "candidates.png")
+    # 主图：待命形象的第一帧（2x2 眼睛的原造型），放大一倍导出，用作 README 封面
+    hero = next(s for s in data["ghost"] if s["id"] == "idle")
+    save(render(hero, hero["frames"][0], scale * 2), "hero.png")
 
     # 终端预览：7 种状态首帧，直接 cat 这个文件就能在终端看到幽灵
     with open(os.path.join(OUT, "terminal-preview.txt"), "w", encoding="utf-8") as f:
         for s in states:
             f.write(f"# {s['id']}\n")
             f.write("\n".join(terminal_lines(s, s["frames"][0])) + "\n\n")
-    print(f"export: {n} 帧 + 3 张拼图 + 终端预览 -> assets/png（scale={scale}）")
+    print(f"export: {n} 帧 + 3 张拼图 + 主图 + 终端预览 -> assets/png（scale={scale}）")
 
 
 if __name__ == "__main__":

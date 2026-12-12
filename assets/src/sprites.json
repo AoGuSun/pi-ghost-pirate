@@ -1328,9 +1328,457 @@
       ]
     },
     {
+      "id": "boo-idle",
+      "kind": "boo-state",
+      "name": "小幽灵 · 待命",
+      "en": "Little Boo · idle",
+      "desc": "小幽灵的待命状态：偶尔眨眼。",
+      "palette": {
+        "n": "#1F2A44",
+        "y": "#F1BE58",
+        "c": "#D5EEF2",
+        "k": "#14161C",
+        "m": "#6F8F98",
+        "r": "#F09082",
+        "e": "#E05B4C",
+        "w": "#FFFFFF",
+        "s": "#C8D3DC"
+      },
+      "outline": "#6FA3AE",
+      "frames": [
+        {
+          "rows": [
+            "................",
+            "................",
+            "......nnnn......",
+            "....nnnnnnnn....",
+            ".....cccccc.....",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..cckkcccckkcc..",
+            "..cckkcccckkcc..",
+            "..crcccmmcccrc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cc.cc.cc.cc...",
+            "...c..c..c......",
+            "................"
+          ],
+          "ms": 2600
+        },
+        {
+          "rows": [
+            "................",
+            "................",
+            "......nnnn......",
+            "....nnnnnnnn....",
+            ".....cccccc.....",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cckkcccckkcc..",
+            "..crcccmmcccrc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cc.cc.cc.cc...",
+            "...c..c..c......",
+            "................"
+          ],
+          "ms": 140
+        }
+      ],
+      "order": 11
+    },
+    {
+      "id": "boo-thinking",
+      "kind": "boo-state",
+      "name": "小幽灵 · 思考中",
+      "en": "Little Boo · thinking",
+      "desc": "小幽灵抬头看帽子上方的金色问号。",
+      "palette": {
+        "n": "#1F2A44",
+        "y": "#F1BE58",
+        "c": "#D5EEF2",
+        "k": "#14161C",
+        "m": "#6F8F98",
+        "r": "#F09082",
+        "e": "#E05B4C",
+        "w": "#FFFFFF",
+        "s": "#C8D3DC"
+      },
+      "outline": "#6FA3AE",
+      "frames": [
+        {
+          "rows": [
+            ".............yy.",
+            "............y...",
+            "......nnnn......",
+            "....nnnnnnnn....",
+            ".....cccccc.....",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..ccckkccckkccc.",
+            "..cccccccccccc..",
+            "..crcccmmcccrc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cc.cc.cc.cc...",
+            "...c..c..c......",
+            "................"
+          ],
+          "ms": 700
+        },
+        {
+          "rows": [
+            "............yy..",
+            ".............y..",
+            "......nnnn......",
+            "....nnnnnnnn....",
+            ".....cccccc.....",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..ccckkccckkccc.",
+            "..cccccccccccc..",
+            "..crcccmmcccrc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cc.cc.cc.cc...",
+            "...c..c..c......",
+            "................"
+          ],
+          "ms": 700
+        }
+      ],
+      "order": 12
+    },
+    {
+      "id": "boo-working",
+      "kind": "boo-state",
+      "name": "小幽灵 · 执行中",
+      "en": "Little Boo · working",
+      "desc": "小幽灵盯着右侧的金色进度块，两侧各有一把小锤子。",
+      "palette": {
+        "n": "#1F2A44",
+        "y": "#F1BE58",
+        "c": "#D5EEF2",
+        "k": "#14161C",
+        "m": "#6F8F98",
+        "r": "#F09082",
+        "e": "#E05B4C",
+        "w": "#FFFFFF",
+        "s": "#C8D3DC"
+      },
+      "outline": "#6FA3AE",
+      "frames": [
+        {
+          "rows": [
+            "................",
+            "................",
+            "......nnnn......",
+            "....nnnnnnnn....",
+            ".....cccccc.....",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..cckkccccyycc..",
+            ".mcckkccccccccm.",
+            "..crcccmmcccrc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cc.cc.cc.cc...",
+            "...c..c..c......",
+            "................"
+          ],
+          "ms": 220
+        },
+        {
+          "rows": [
+            "................",
+            "................",
+            "......nnnn......",
+            "....nnnnnnnn....",
+            ".....cccccc.....",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            ".mcckkccccyyccm.",
+            "..cckkcccccccc..",
+            "..crcccmmcccrc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cc.cc.cc.cc...",
+            "...c..c..c......",
+            "................"
+          ],
+          "ms": 220
+        }
+      ],
+      "order": 13
+    },
+    {
+      "id": "boo-waiting",
+      "kind": "boo-state",
+      "name": "小幽灵 · 等待输入",
+      "en": "Little Boo · waiting",
+      "desc": "小幽灵张着圆圆的嘴，头顶冒出两个小点。",
+      "palette": {
+        "n": "#1F2A44",
+        "y": "#F1BE58",
+        "c": "#D5EEF2",
+        "k": "#14161C",
+        "m": "#6F8F98",
+        "r": "#F09082",
+        "e": "#E05B4C",
+        "w": "#FFFFFF",
+        "s": "#C8D3DC"
+      },
+      "outline": "#6FA3AE",
+      "frames": [
+        {
+          "rows": [
+            ".............y.y",
+            "................",
+            "......nnnn......",
+            "....nnnnnnnn....",
+            ".....cccccc.....",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..cckkcccckkcc..",
+            "..cckkcccckkcc..",
+            "..crccmmmmmmcrc.",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cc.cc.cc.cc...",
+            "...c..c..c......",
+            "................"
+          ],
+          "ms": 600
+        },
+        {
+          "rows": [
+            ".............y.y",
+            "................",
+            "......nnnn......",
+            "....nnnnnnnn....",
+            ".....cccccc.....",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..cckkcccckkcc..",
+            "..cckkcccckkcc..",
+            "..crccmmkkmmcrc.",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cc.cc.cc.cc...",
+            "...c..c..c......",
+            "................"
+          ],
+          "ms": 600
+        }
+      ],
+      "order": 14
+    },
+    {
+      "id": "boo-success",
+      "kind": "boo-state",
+      "name": "小幽灵 · 完成",
+      "en": "Little Boo · success",
+      "desc": "小幽灵闭眼微笑，两颊腮红更明显，头顶两侧闪光。",
+      "palette": {
+        "n": "#1F2A44",
+        "y": "#F1BE58",
+        "c": "#D5EEF2",
+        "k": "#14161C",
+        "m": "#6F8F98",
+        "r": "#F09082",
+        "e": "#E05B4C",
+        "w": "#FFFFFF",
+        "s": "#C8D3DC"
+      },
+      "outline": "#6FA3AE",
+      "frames": [
+        {
+          "rows": [
+            ".y....nnnn....y.",
+            "................",
+            "......nnnn......",
+            "....nnnnnnnn....",
+            ".....cccccc.....",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..crrcmmmmmcrrc.",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cc.cc.cc.cc...",
+            "...c..c..c......",
+            "................"
+          ],
+          "ms": 900
+        },
+        {
+          "rows": [
+            "...y..nnnn..y...",
+            "................",
+            "......nnnn......",
+            "....nnnnnnnn....",
+            ".....cccccc.....",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..crrccmmmmccrr.",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cc.cc.cc.cc...",
+            "...c..c..c......",
+            "................"
+          ],
+          "ms": 700
+        }
+      ],
+      "order": 15
+    },
+    {
+      "id": "boo-error",
+      "kind": "boo-state",
+      "name": "小幽灵 · 出错",
+      "en": "Little Boo · error",
+      "desc": "小幽灵眼睛变成红色叉，皱眉，旁边闪烁红色感叹号。",
+      "palette": {
+        "n": "#1F2A44",
+        "y": "#F1BE58",
+        "c": "#D5EEF2",
+        "k": "#14161C",
+        "m": "#6F8F98",
+        "r": "#F09082",
+        "e": "#E05B4C",
+        "w": "#FFFFFF",
+        "s": "#C8D3DC"
+      },
+      "outline": "#6FA3AE",
+      "frames": [
+        {
+          "rows": [
+            "..............ee",
+            "................",
+            "......nnnn......",
+            "....nnnnnnnn....",
+            ".....cccccc.....",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..cceecccceecc..",
+            "..cceecccceecc..",
+            "..crccmccmcccrc.",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cc.cc.cc.cc...",
+            "...c..c..c......",
+            "................"
+          ],
+          "ms": 260
+        },
+        {
+          "rows": [
+            "................",
+            "................",
+            "......nnnn......",
+            "....nnnnnnnn....",
+            ".....cccccc.....",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..cceecccceecc..",
+            "..cceecccceecc..",
+            "..crccmccmcccrc.",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cc.cc.cc.cc...",
+            "...c..c..c......",
+            "................"
+          ],
+          "ms": 260
+        }
+      ],
+      "order": 16
+    },
+    {
+      "id": "boo-sleeping",
+      "kind": "boo-state",
+      "name": "小幽灵 · 休眠",
+      "en": "Little Boo · sleeping",
+      "desc": "小幽灵闭眼，头顶飘着一个红色的 Z。",
+      "palette": {
+        "n": "#1F2A44",
+        "y": "#F1BE58",
+        "c": "#D5EEF2",
+        "k": "#14161C",
+        "m": "#6F8F98",
+        "r": "#F09082",
+        "e": "#E05B4C",
+        "w": "#FFFFFF",
+        "s": "#C8D3DC"
+      },
+      "outline": "#6FA3AE",
+      "frames": [
+        {
+          "rows": [
+            "rrr....nnnn.....",
+            "r.r..nnnnnnnn...",
+            "......nnnn......",
+            "....nnnnnnnn....",
+            ".....cccccc.....",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..crcccmmcccrc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cc.cc.cc.cc...",
+            "...c..c..c......",
+            "................"
+          ],
+          "ms": 1400
+        },
+        {
+          "rows": [
+            "......nnnn..rrr.",
+            "....nnnnnnnnr.r.",
+            "......nnnn......",
+            "....nnnnnnnn....",
+            ".....cccccc.....",
+            "...cccccccccc...",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..crcccmmcccrc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cccccccccccc..",
+            "..cc.cc.cc.cc...",
+            "...c..c..c......",
+            "................"
+          ],
+          "ms": 1400
+        }
+      ],
+      "order": 17
+    },
+    {
       "id": "boo-santa",
       "kind": "boo",
-      "order": 11,
+      "order": 18,
       "name": "圣诞小幽灵",
       "en": "Santa Boo",
       "desc": "红色圣诞帽，白色绒球向右垂下。",
@@ -1400,7 +1848,7 @@
     {
       "id": "boo-party",
       "kind": "boo",
-      "order": 12,
+      "order": 19,
       "name": "生日小幽灵",
       "en": "Birthday Boo",
       "desc": "彩色锥形生日帽，顶部一颗小绒球。",
@@ -1470,7 +1918,7 @@
     {
       "id": "boo-pumpkin",
       "kind": "boo",
-      "order": 13,
+      "order": 20,
       "name": "南瓜小幽灵",
       "en": "Pumpkin Boo",
       "desc": "万圣节主题，头顶一只橙色小南瓜。",
@@ -1540,7 +1988,7 @@
     {
       "id": "boo-bunny",
       "kind": "boo",
-      "order": 14,
+      "order": 21,
       "name": "兔子小幽灵",
       "en": "Bunny Boo",
       "desc": "两只白色长耳朵，内耳是珊瑚色。",
@@ -1610,7 +2058,7 @@
     {
       "id": "boo-grad",
       "kind": "boo",
-      "order": 15,
+      "order": 22,
       "name": "毕业小幽灵",
       "en": "Graduate Boo",
       "desc": "黑色方帽，金色流苏垂在右侧。",
@@ -1680,7 +2128,7 @@
     {
       "id": "boo-beret",
       "kind": "boo",
-      "order": 16,
+      "order": 23,
       "name": "贝雷帽小幽灵",
       "en": "Beret Boo",
       "desc": "紫色贝雷帽偏向一侧，像一位小画家。",
@@ -1750,7 +2198,7 @@
     {
       "id": "boo-heart",
       "kind": "boo",
-      "order": 17,
+      "order": 24,
       "name": "爱心小幽灵",
       "en": "Heart Boo",
       "desc": "情人节主题，头顶一颗红心。",
@@ -1820,7 +2268,7 @@
     {
       "id": "boo-flower",
       "kind": "boo",
-      "order": 18,
+      "order": 25,
       "name": "花朵小幽灵",
       "en": "Flower Boo",
       "desc": "春天主题，头顶一朵小白花。",

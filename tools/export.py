@@ -202,6 +202,13 @@ def main():
     shown = [next(s for s in data["candidates"] if s["slug"] == slug) for slug in ("jolly-roger", "ghost", "kraken")]
     save(sheet(shown, scale, gap, len(shown), "zh"), "candidates.png")
     save(sheet(states, scale, gap, len(states), "en"), "ghost-states-en.png")
+    # 小幽灵的 7 种工作状态
+    boo_states = [s for s in data["ghost"] if s["kind"] == "boo-state"]
+    save(sheet(boo_states, scale, gap, len(boo_states), "zh"), "boo-states.png")
+    save(sheet(boo_states, scale, gap, len(boo_states), "en"), "boo-states-en.png")
+    # 两组并列对照：小幽灵一组在前，大幽灵一组在后
+    save(sheet(boo_states + states, scale, gap, len(states), "zh"), "ghost-states-both.png")
+    save(sheet(boo_states + states, scale, gap, len(states), "en"), "ghost-states-both-en.png")
     save(sheet(variants, scale, gap, len(variants), "en"), "ghost-variants-en.png")
     save(sheet(shown, scale, gap, len(shown), "en"), "candidates-en.png")
     # 主图：小幽灵（mini）的第一帧，放大一倍导出，用作 README 封面
@@ -218,7 +225,7 @@ def main():
         for s in states:
             f.write(f"# {s['id']}\n")
             f.write("\n".join(terminal_lines(s, s["frames"][0])) + "\n\n")
-    print(f"export: {n} 帧 + 4 张带名称拼图（中英各一份）+ 主图 + 终端预览 -> assets/png（scale={scale}）")
+    print(f"export: {n} 帧 + 7 张带名称拼图（中英各一份）+ 主图 + 终端预览 -> assets/png（scale={scale}）")
 
 
 if __name__ == "__main__":

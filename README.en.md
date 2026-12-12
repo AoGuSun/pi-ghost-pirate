@@ -9,7 +9,7 @@ A pixel-art mascot for the [Pi coding agent](https://pi.dev). A little ghost in 
 
 ## What it does · 功能
 
-- **7 working states** driven by pi's agent events: idle, thinking, working, waiting, success, error, sleeping.
+- **7 working states** driven by pi's agent events: idle, thinking, working, waiting, success, error, sleeping. Each state comes in two sizes: Little Boo and the full-size ghost.
 - **4 variants**: Ghost Captain, Bandana Ghost, Little Boo, Lantern Ghost.
 - **16 × 16 sprites** drawn with terminal half-block characters, so it needs no image support in the terminal.
 - **Truecolor or 256 colors**, chosen from `COLORTERM`.
@@ -55,7 +55,9 @@ Any variant or Little Boo theme id also works: `/ghost captain`, `/ghost bandana
 
 The `waiting` and `sleeping` sprites are drawn and can be locked with `/ghost`, but the extension does not switch to them on its own yet. See [Roadmap](#roadmap).
 
-![Idle, thinking, working, waiting, success, error and sleeping](assets/png/ghost-states-en.png)
+The two rows match one to one: Little Boo on top, the full-size ghost below.
+
+![The seven working states: Little Boo on the top row, the full-size ghost on the bottom row](assets/png/ghost-states-both-en.png)
 
 ## Showcase · 展示
 
